@@ -5,7 +5,7 @@ a cookie scanner, and a verifiable consent log, powered by
 [CookiesRegTech](https://www.cookiesregtech.com).
 
 Helps with GDPR, UK GDPR, CCPA/CPRA, LGPD, POPIA, and PIPEDA compliance.
-Supports Sanity Studio v5 and v6.
+Supports Sanity Studio v6 and v7.
 
 ## Installation
 
