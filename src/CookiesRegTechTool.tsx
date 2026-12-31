@@ -342,7 +342,8 @@ export function CookiesRegTechTool(): JSX.Element {
                 type="checkbox"
                 checked={consent}
                 onChange={(e) => setConsent(e.currentTarget.checked)}
-                style={{marginTop: 5, accentColor: '#6d28d9'}}
+                // The Studio's CSS reset sets `appearance: none` on inputs, which hides a native checkbox.
+                style={{marginTop: 5, accentColor: '#6d28d9', appearance: 'auto'}}
               />
               <span>
                 Create a free CookiesRegTech account for this email, connect this website, and accept the{' '}
